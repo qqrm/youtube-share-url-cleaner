@@ -36,7 +36,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Run actionlint
-        uses: devops-actions/actionlint@216abcda9203ffeaeb953db1b151c94e1927c5bf
+        uses: devops-actions/actionlint@1127887bc5b38beddaafc906b5f293430ef6d255
 
   zizmor:
     name: zizmor
